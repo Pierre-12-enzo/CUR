@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catholic University of Rwanda - Registration Certificate</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Sans+Pro:wght@300;400;600&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Source Sans Pro', sans-serif;
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        
+        .certificate-container {
+            width: 210mm;
+            min-height: 297mm;
+            background: white;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            padding: 25mm;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        /* Watermark and decorative elements */
+        .watermark {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 180px;
+            opacity: 0.03;
+            color: #1a3c6e;
+            z-index: 0;
+            font-weight: bold;
+            pointer-events: none;
+        }
+        
+        .border-decoration {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            pointer-events: none;
+        }
+        
+        .corner {
+            position: absolute;
+            width: 60px;
+            height: 60px;
+        }
+        
+        .corner-tl {
+            top: 15px;
+            left: 15px;
+            border-top: 3px solid #1a3c6e;
+            border-left: 3px solid #1a3c6e;
+        }
+        
+        .corner-tr {
+            top: 15px;
+            right: 15px;
+            border-top: 3px solid #1a3c6e;
+            border-right: 3px solid #1a3c6e;
+        }
+        
+        .corner-bl {
+            bottom: 15px;
+            left: 15px;
+            border-bottom: 3px solid #1a3c6e;
+            border-left: 3px solid #1a3c6e;
+        }
+        
+        .corner-br {
+            bottom: 15px;
+            right: 15px;
+            border-bottom: 3px solid #1a3c6e;
+            border-right: 3px solid #1a3c6e;
+        }
+        
+        /* Header styles */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #e6e6e6;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .university-info {
+            flex: 1;
+            text-align: center;
+        }
+        
+        .logo {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #1a3c6e, #2c5ba3);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 22px;
+            font-weight: bold;
+            margin: 0 auto 15px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .university-name {
+            font-family: 'Playfair Display', serif;
+            color: #1a3c6e;
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+        
+        .university-details {
+            font-size: 12px;
+            color: #666;
+            line-height: 1.4;
+        }
+        
+        .photo-placeholder {
+            width: 120px;
+            height: 150px;
+            border: 2px dashed #ccc;
+            border-radius: 5px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: #999;
+            font-size: 12px;
+            background-color: #f9f9f9;
+        }
+        
+        .photo-placeholder i {
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+        
+        /* Main content styles */
+        .main-content {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .office-title {
+            text-align: center;
+            font-size: 16px;
+            color: #1a3c6e;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+        
+        .certificate-title {
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            color: #1a3c6e;
+            margin-bottom: 30px;
+            text-decoration: underline;
+            text-underline-offset: 5px;
+        }
+        
+        .certificate-text {
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 40px;
+        }
+        
+        .form-field {
+            display: inline-block;
+            min-width: 300px;
+            border-bottom: 1px dotted #999;
+            margin: 0 5px;
+            height: 24px;
+            vertical-align: bottom;
+        }
+        
+        .signature-area {
+            text-align: right;
+            margin-top: 60px;
+        }
+        
+        .signature-line {
+            width: 250px;
+            border-bottom: 1px solid #333;
+            margin: 40px 0 10px auto;
+        }
+        
+        .signature-title {
+            font-style: italic;
+            color: #555;
+        }
+        
+        /* Footer styles */
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 12px;
+            color: #777;
+            border-top: 1px solid #e6e6e6;
+            padding-top: 15px;
+        }
+        
+        /* Print styles */
+        @media print {
+            body {
+                background: none;
+                padding: 0;
+            }
+            
+            .certificate-container {
+                box-shadow: none;
+                padding: 15mm;
+                width: 100%;
+                height: 100%;
+            }
+            
+            .no-print {
+                display: none;
+            }
+        }
+        
+        /* Action buttons */
+        .actions {
+            margin-top: 20px;
+            text-align: center;
+        }
+        
+        .btn {
+            padding: 12px 25px;
+            background: #1a3c6e;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background 0.3s;
+            margin: 0 10px;
+        }
+        
+        .btn:hover {
+            background: #2c5ba3;
+        }
+        
+        .btn-print {
+            background: #2c5ba3;
+        }
+        
+        .btn-download {
+            background: #3a7bd5;
+        }
+    </style>
+</head>
+<body>
+    <div class="certificate-container">
+        <div class="watermark">CUR</div>
+        
+        <div class="border-decoration">
+            <div class="corner corner-tl"></div>
+            <div class="corner corner-tr"></div>
+            <div class="corner corner-bl"></div>
+            <div class="corner corner-br"></div>
+        </div>
+        
+        <div class="header">
+            <div class="university-info">
+                <div class="logo">CUR</div>
+                <h1 class="university-name">CATHOLIC UNIVERSITY OF RWANDA</h1>
+                <div class="university-details">
+                    <p>P.o Box 49 Butare/Huye - RWANDA</p>
+                    <p>Registry: 250 733 214 677 - Administration: 250 733 214 678</p>
+                    <p>Email: catholic.university.rwanda@gmail.com</p>
+                    <p>Website: www.cur.ac.rw</p>
+                </div>
+            </div>
+            
+            <div class="photo-placeholder">
+                <i class="fas fa-camera"></i>
+                <span>Student Photo</span>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <p class="office-title">Office Of The Registrar</p>
+            <h2 class="certificate-title">REGISTRATION CERTIFICATE</h2>
+            
+            <div class="certificate-text">
+                <p>This certificate confirms that the student <strong>Mr/Ms <span class="form-field"></span></strong></p>
+                <p>has registered at Catholic University of Rwanda during the academic year <strong><span class="form-field"></span></strong></p>
+                <p>Registration number: <strong><span class="form-field"></span></strong></p>
+                <p>Faculty: <strong><span class="form-field"></span></strong></p>
+                <p>Department: <strong><span class="form-field"></span></strong></p>
+                <p>Level: <strong><span class="form-field"></span></strong></p>
+                <p>Program: <strong><span class="form-field"></span></strong></p>
+                <p>Please, bring this certificate to the Registry Services in order to get your student ID card.</p>
+                <p>Done at TABA, on <strong><span class="form-field"></span></strong></p>
+            </div>
+            
+            <div class="signature-area">
+                <div class="signature-line"></div>
+                <p class="signature-title">Academic Registrar</p>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>Official Document - Catholic University of Rwanda</p>
+            <p>This document is generated automatically and does not require a stamp</p>
+        </div>
+    </div>
+    
+    <div class="actions no-print">
+        <button class="btn btn-print" onclick="window.print()">
+            <i class="fas fa-print"></i> Print Certificate
+        </button>
+        <button class="btn btn-download" onclick="alert('Download functionality would be implemented here')">
+            <i class="fas fa-download"></i> Download PDF
+        </button>
+    </div>
+</body>
+</html>

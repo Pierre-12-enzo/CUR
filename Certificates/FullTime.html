@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        :root {
+            --primary-blue: #0b63b8;
+            --secondary-blue: #0077b6;
+        }
+
+        .container {
+            width: 90%;
+            margin: auto;
+            padding: 2px;
+            box-sizing: border-box;
+        }
+
+        .header {
+            width: 90%;
+            margin: auto;
+            padding: 10px;
+            padding-bottom: 0;
+        }
+        .header img{
+            width: 100%;
+        }
+
+        .main .title {
+            padding-top: 10px;
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+        .main .content {
+            text-align: left;
+            font-size: 16px;
+        }
+
+        .main .content p {
+            line-height: 20px;
+        }
+
+        .main .content span {
+            font-weight: 600;
+        }
+
+        footer p {
+            text-align: center;
+            font-weight: bold;
+            font-size: 16px;
+            margin-top: 50px;
+        }
+
+        .no-print button {
+            background-color: var(--secondary-blue);
+            padding: 15px;
+            border-radius: 10px;
+            outline: none;
+            cursor: pointer;
+            font-size: 20px;
+            border: none;
+            color: wheat;
+
+        }
+
+        @media print {
+            .no-print {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+         <div class="header">
+            <img src="../paper.png" alt="">
+        </div>
+        <!--main content-->
+
+        <div class="main">
+            <div class="title">
+                <p>Office of the Registrar </p>
+                <p style="text-align: center;">TO WHOM IT MAY CONCERN</p>
+            </div>
+            <div class="content">
+                <p>
+                    This is to certify that <span style="color: var(--secondary-blue);">DUFITUMUKIZA</span> Yves is a Full-time student at Catholic University of
+                    Rwanda.
+                <p>Registration number: <span style="color: var(--secondary-blue);">1CUR23AK06817</span></p>
+                <p>Faculty: <span>Education</span></p>
+                <p>Department: <span>Didactics</span></p>
+                <p>Option: <span>Mathematics and Computer Sciences</span></p>
+                <p>Level: <span>8 Semester 7&amp; Semester 8</span></p>
+                <p>Program: <span>Weekend</span></p>
+                <p>Academic Year: <span>2024-2025</span></p>
+                <p>The present document is delivered for administrative use.</p>
+                <p style="margin: 50px 0;">Issued at TABA on 05 th July 2025</p>
+
+                </p>
+
+                <div class="signature-area">
+                    <p style="line-height: 20px; font-weight: 700;">
+                        MUTAYOMBA Sylvestre <br><br>
+                        Academic Registrar
+                    </p>
+                </div>
+            </div>
+
+            <footer>
+                <p>AUDI ET AUDE</p>
+            </footer>
+            <div class="no-print">
+                <button onclick="window.print()">Print Certificate</button>
+            </div>
+        </div>
+</body>
+
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        :root {
+            --primary-blue: #0b63b8;
+            --secondary-blue: #0077b6;
+        }
+
+        .container {
+            width: 90%;
+            margin: auto;
+            padding: 2px;
+            box-sizing: border-box;
+        }
+
+        .header {
+            width: 90%;
+            margin: auto;
+            padding: 10px;
+            padding-bottom: 0;
+        }
+        .header img{
+            width: 100%;
+        }
+        .main .title {
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 1px;
+            margin-bottom: 4px;
+            padding-top: 10px;
+        }
+
+        .main .content {
+            text-align: left;
+            font-size: 15px;
+        }
+
+        .main .content p {
+            line-height: 20px;
+            margin-bottom: 10px;
+        }
+
+        .main .content span {
+            font-weight: 600;
+        }
+
+        footer p {
+            text-align: center;
+            font-weight: bold;
+            font-size: 16px;
+            margin-top: 50px;
+        }
+
+        .no-print button {
+            background-color: var(--secondary-blue);
+            padding: 15px;
+            border-radius: 10px;
+            outline: none;
+            cursor: pointer;
+            font-size: 20px;
+            border: none;
+            color: wheat;
+
+        }
+
+        @media print {
+            .no-print {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="../paper.png" alt="">
+        </div>
+        <!--main content-->
+
+        <div class="main">
+            <div class="title">
+                <p> Office of the Academic Registrar </p>
+                <p>s.mutayomba@cur.ac.rw</p>
+            </div>
+            <div class="content">
+                <p>Huye, August 25 th 2025 </p>
+                <strong> To: Director General of Immigration and Emigration</strong>
+                <p> &nbsp;&nbsp;&nbsp;Huye-Rwanda</p>
+                <p>Dear Sir,</p>
+                <strong> Re: Recommendation for Mr. D.BROWN Fredrick.</strong>
+
+                <p>
+                    I, the undersigned, MUTAYOMBA Sylvestre, Academic Registrar of the Catholic University of Rwanda
+                    (CUR), hereby recommends <span>D.BROWN Fredrick</span>, a Liberian citizen with passport number:
+                    <span>PP0355572.</span>
+                </p>
+                <p> He has an admission letter from our university in the Faculty of Health Sciences, Department of
+                    Nursing
+                    for the 2025-2026 academic year. He is waiting for the index number from the national council of
+                    Nurses
+                    and Midwives (NCNM).The index number from NCNM is a requirement for the applicant in Health
+                    Sciences to get the registration number. For the reasons mentioned above, <span>D.BROWN Fredrick</span> would
+                    like to get official documents authorizing him to stay in Rwanda during his studies. .
+                </p>
+                <br>
+                <p>
+                    For further information don’t hesitate to contact us:
+                </p>
+                <p>
+                    0780604140 (Ms.GASANGO Liliane, Director of Administration and Finance, CUR.)
+                </p>
+                <p>
+                    0788231972 (Dr.Byukusenga Celine, incharge of international students, CUR).
+                </p>
+                <p class="subfooter">
+                    This document is delivered for administration use. <br>
+                    Issued at CUR on 06 <sup>th</sup> September 2024
+                </p>
+                <div class="signature-area">
+                    <p style="line-height: 20px; font-weight: 700;">
+                        MUTAYOMBA Sylvestre <br><br>
+                        Academic Registrar
+                    </p>
+                </div>
+            </div>
+
+            <footer>
+                <p>AUDI ET AUDE</p>
+            </footer>
+            <div class="no-print">
+                <button onclick="window.print()">Print Certificate</button>
+            </div>
+        </div>
+</body>
+
+</html>

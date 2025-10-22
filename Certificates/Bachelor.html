@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        .container {
+            width: 90%;
+            margin: auto;
+            padding: 2px;
+            box-sizing: border-box;
+        }
+        .header {
+            width: 90%;
+            margin: auto;
+            padding: 10px;
+            padding-bottom: 0;
+        }
+        .header img{
+            width: 100%;
+        }
+
+        .main .title{
+            padding-top: 10px;
+        }
+        .main .title p{
+            font-size: 17px;
+            line-height: 20px;
+            text-align: center;
+            font-weight: bold;
+        }
+        .content{
+            padding-top: 0;
+            font-size: 16px;
+            line-height: 25px;
+            text-align: justify;
+        }
+        .content p{
+            margin-bottom: 40px;
+        }
+        .content .highlight{
+            font-weight: bold;
+        }
+        .signature-area{
+            margin-top: 20px;
+            font-weight: bold;
+            line-height: 50px;
+        }
+        .no-print button{
+            background-color: #0077b6;
+            padding: 15px;
+            border-radius: 10px;
+            outline: none;
+            cursor: pointer;
+            font-size: 20px;
+            border: none;
+            color: wheat;
+
+        }
+        footer p{
+            text-align: center;
+            font-weight: bold;
+            font-size: 16px;
+            margin-top: 50px;
+        }
+         @media print {
+            .no-print {
+                display: none;
+            }
+         }
+    </style>
+    <title>CUR</title>
+</head>
+<body>
+    <div class="container">
+         <div class="header">
+            <img src="../paper.png" alt="">
+        </div>
+        <div class="main">
+            <div class="title">
+            <p>TO WHOM IT MAY CONCERN</p>
+            <p>Eligibility Certificate</p>
+            </div>
+            
+
+            <!--Content-->
+            <div class="content">
+            
+            <p>This is to certify that <span class="highlight">Ms. UWAMAHORO Fortune</span>, born on 01<sup>st</sup> January 1994, Id No 1199470205339106 and Passport No PC818253 from <span class="highlight">Catholic University of Rwanda</span> has passed the <span class="highlight">Bachelor of Human Nutrition</span> with the degree number BD03431 on 17<sup>th</sup> December 2022 in accordance with rules and regulations established by <span class="highlight">Catholic University of Rwanda.</span></p>
+            
+            <p><span class="highlight">Ms. UWAMAHORO Fortune</span>, then completed, Four (4) years of Undergraduate Education in Rwanda under English System.</p>
+            
+            <p>I further hereby attest that <span class="highlight">Ms. UWAMAHORO Fortune</span> has the right to apply for admission to all Postgraduate Higher Education Institutions in Rwanda and abroad.</p>
+            
+            <p class="date-location">Done at TABA on 05<sup>th</sup> June 2025.</p>
+           </div>
+           <!--Signature-->
+           <div class="signature-area">
+               <div class="signatory-name">MUTAYOMBA Sylvestre</div>
+               <div class="signatory-title">Academic Registrar</div>
+           </div>
+
+        </div>
+        <footer>
+            <p>AUDI ET AUDE</p>
+        </footer>
+        <div class="no-print">
+            <button onclick="window.print()">Print Certificate</button>
+        </div>
+
+    </div>
+</body>
+</html>

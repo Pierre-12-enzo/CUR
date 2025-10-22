@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            width: 80%;
+            margin: auto;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        .header{
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            align-items: center;
+            padding-top: 10px;
+            margin: 0;
+        }
+        .header .left{
+            width: 80%;
+            padding: 5px;
+        }
+        .header .left img{
+            width: 100%;
+            height: 100%;
+        }
+        
+        .header .right{
+            width: 12%;
+            margin-left: 10px;
+            justify-content: center;
+            align-items: center;
+        }
+        .header .right .profile{
+            width: 90px;
+            height: 110px;
+            border-radius: 50%;
+            border: 1px dotted black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            background: #f8f8f8;
+            position: relative;
+        }
+        .header .right .profile img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+            display: block;
+        }
+        .watermark {
+            position: absolute;
+            top: 60%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 180px;
+            opacity: 0.03;
+            color: #1a3c6e;
+            z-index: 0;
+            font-weight: bold;
+            pointer-events: none;
+        }
+        .main{
+            position: relative;
+            z-index: 1;
+            padding: 10px;
+            box-sizing: border-box;
+            margin-top: -20px;
+        }
+        .main .title, .main .end{
+            font-weight: bold;
+            font-size: 20px;
+            margin-bottom: 0;
+        }
+        .end{
+            width: 30%;
+            border-top: solid black 1px;
+        }
+        footer p{
+            text-align: center;
+            font-weight: bold;
+            font-size: 16px;
+            margin-top: 50px;
+        }
+        .wide-input {
+            width: 100%;
+            font-size: 24px;
+            font-weight: bold;
+            padding: 8px 12px;
+            outline: none;
+            border: none;
+            border-bottom: 2px dotted #222;
+            background: transparent;
+            color: #222;
+        }
+        .input-row {
+            display: flex;
+            align-items: center;
+            gap: 1px;
+            margin-bottom: 10px;
+        }
+        .input-row span {
+            flex: 0 0 auto;
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 2px;
+        }
+        .input-row .wide-input {
+            flex: 1 1 auto;
+            font-size: 8px;
+            font-weight: bold;
+            padding: 0 5px;
+            outline: none;
+            border: none;
+            border-bottom: 2px dotted #222;
+            background: transparent;
+            color: #222;
+            min-width: 120px;
+        }
+        .no-print button{
+            background-color: #0077b6;
+            padding: 15px;
+            border-radius: 10px;
+            outline: none;
+            cursor: pointer;
+            font-size: 20px;
+            border: none;
+            color: wheat;
+
+        }
+         @media print {
+            body {
+                background: none;
+                padding: 0;
+            }
+            
+            .container {
+                box-shadow: none;
+                padding: 4px;
+                background-color: red;
+                width: 100%;
+                height: 100%;
+            }
+
+            
+            .no-print {
+                display: none;
+            }
+            
+            .header .right{
+                width: 15%;
+                padding-bottom: 25px;
+            }
+            .header .right .profile{
+                width: 90px;
+                height: 110px;
+                overflow: hidden;
+                background: #f8f8f8;
+                position: relative;
+            }
+            .header .right .profile img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+            display: block;
+        }
+            .watermark {
+                position: absolute;
+                top: 35%;
+            }
+            footer p{
+                font-size: 25px;
+                font-weight: bold;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+         <div class="watermark">CUR</div>
+        <div class="header">
+            <div class="left">
+                <img src="../paper.png" alt="">
+            </div>
+            <div class="right">
+                <div class="profile">
+                    <P style="text-align: center;">PROFILE</P>
+                    <!--put image from DB-->
+                   <!--<img id="profile-img" src="" alt="Profile Photo">
+                -->
+                </div>
+            </div>
+        </div>
+
+        <!--Main section-->
+
+        <div class="main">
+            <p class="title">Office Of The Registrar</p>
+            <h3 style="text-align: center; text-decoration: underline;">REGISTRATION CERTIFICATE</h3> 
+            <div class="content">
+                <div class="input-row"><span>This certificate confirms that the student Mr/Ms</span><input class="wide-input" type="text"></div>
+                <div class="input-row"><span>has registered at Catholic University of Rwanda during the academic year</span><input class="wide-input" type="text"></div>
+                <div class="input-row"><span>Registration number:</span><input class="wide-input" type="text"></div>
+                <div class="input-row"><span>Faculty:</span><input class="wide-input" type="text"></div>
+                <div class="input-row"><span>Department:</span><input class="wide-input" type="text"></div>
+                <div class="input-row"><span>Option:</span><input class="wide-input" type="text"></div>
+                <div class="input-row"><span>Level:</span><input class="wide-input" type="text"></div>
+                <div class="input-row"><span>Program:</span><input class="wide-input" type="text"></div>
+                <p>Please, bring this certificate to the Registry Services in order to get your student ID card.</p>
+                <div class="input-row"><span>Done at TABA, on</span><input class="wide-input" type="text"></div>
+                <br>
+                <p class="end">Academic Registrar</p>
+            </div>   
+        </div>
+        <footer>
+            <p>AUDI ET AUDE</p>
+        </footer>
+        <div class="no-print">
+            <button onclick="window.print()">Print Certificate</button>
+        </div>
+    </div>
+</body>
+</html>

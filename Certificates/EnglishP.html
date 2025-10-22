@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        .container {
+            width: 90%;
+            margin: auto;
+            padding: 2px;
+            box-sizing: border-box;
+        }
+        .header {
+            width: 90%;
+            margin: auto;
+            padding: 10px;
+            padding-bottom: 0;
+        }
+        .header img{
+            width: 100%;
+        }
+        .main .title{
+            padding-top: 10px;
+            font-size: 25px;
+            font-weight: bold;
+        }
+        .main .content{
+            text-align: center;
+            font-size: 24px;
+        }
+        .main .content p{
+            line-height: 30px;
+            margin-bottom: 50px;
+        }
+        .main .content span{
+            color: #0077b6;
+            font-style: italic;
+            font-size: 28px;
+        }
+         footer p{
+            text-align: center;
+            font-weight: bold;
+            font-size: 16px;
+            margin-top: 50px;
+        }
+        .no-print button{
+            background-color: #0077b6;
+            padding: 15px;
+            border-radius: 10px;
+            outline: none;
+            cursor: pointer;
+            font-size: 20px;
+            border: none;
+            color: wheat;
+
+        }
+        @media print {
+            .no-print {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+         <div class="header">
+            <img src="../paper.png" alt="">
+        </div>
+        <div class="main">
+            <div class="title">
+                <p>Office of the Academic Registrar </p>
+                <p style="text-align: center;">ENGLISH PROFICIENCY CERTIFICATE</p>
+            </div>
+            <div class="content">
+                <p>This is to certify that the student <span> MURINZI Joseph
+               ,Registration</span> number <span>1CUR24AK09109</span> has successfully
+                    completed all modules for undergraduate studies at Catholic
+                    University of Rwanda where the medium of instruction is English.
+                <p> Done at TABA on 10<sup>th</sup> July 2025</p>
+                <p>MUTAYOMBA Sylvestre 
+                <br>  Academic Registrar</p>
+
+
+
+
+            </div>
+        </div>
+         <footer>
+            <p>AUDI ET AUDE</p>
+        </footer>
+        <div class="no-print">
+            <button onclick="window.print()">Print Certificate</button>
+        </div>
+    </div>
+</body>
